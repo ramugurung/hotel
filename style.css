@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: 0;
+}
+
+div{
+    margin: 10px;
+    flex-wrap: wrap;
+    display: inline-block;
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+
+    animation-name: example;
+   animation-duration: 5s;
+   animation-timing-function: ease-in;
+   animation-delay: 0s;
+   animation-direction: alternate;
+   animation-fill-mode: both;
+   animation-play-state: running;
+
+
+
+}
+.hover:div{
+    animation-play-state: paused;
+}
+@keyframes example{
+    from{
+      transform: translateY(0px) rotate(0deg);
+    }
+    to{
+ transform: translateY(-100px) rotate(135deg);
+    }
+    }
